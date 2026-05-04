@@ -1,0 +1,88 @@
+:root {
+    --bg-dark: hsl(260, 5%, 5%);
+    --bg-light: hsl(260, 5%, 12%);
+    
+    --txt-main: hsl(260, 10%, 95%);
+    --txt-muted: hsl(260, 10%, 70%);
+
+    --primary: hsl(260, 90%, 70%);
+
+    font-family: Arial;
+    font-size: 16px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    display: flex;
+    justify-content: center;
+}
+
+main {
+    max-width: 1200px;
+}
+
+h2 {
+    font-size: 2rem;
+    color: var(--txt-main);
+    margin-bottom: 1rem;
+}
+
+p {
+    font-size: 1rem;
+    color: var(--txt-muted);
+    margin-bottom: 3rem;
+}
+
+.keyboard {
+    font-size: 1rem;
+    font-family: "Charis SIL", "Gentium Plus", "Doulos SIL", "Segoe UI", "DejaVu Sans", "Lucida Grande", "Arial", sans-serif;
+    color: var(--txt-main);
+    background-color: var(--bg-light);
+    border: none;
+    resize: none;
+    border-radius: 1rem;
+    padding: 1rem;
+    width: 100%;
+    margin-bottom: 3rem;
+}
+
+.table {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    grid-gap: 0.5rem;
+    font-size: 1rem;
+    color: var(--txt-main);
+}
+
+.table * {
+    text-align: center;
+    background-color: var(--bg-light);
+    padding: 0.5rem 1rem;
+}
+
+.entry {
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.entry:hover {
+    background-color: var(--primary);
+}
+
+.english-table {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 0.5rem;
+    font-size: 1rem;
+    color: var(--txt-main);
+}
+
+.english-table * {
+    text-align: center;
+    background-color: var(--bg-light);
+    padding: 0.5rem 1rem;
+}
